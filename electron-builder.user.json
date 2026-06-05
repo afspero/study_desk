@@ -1,0 +1,22 @@
+{
+  "appId": "com.study.desk",
+  "productName": "Study Desk",
+  "directories": {
+    "output": "release-user"
+  },
+  "files": [
+    "dist-user/**/*",
+    "electron/user-main.cjs",
+    "package.json"
+  ],
+  "extraMetadata": {
+    "main": "electron/user-main.cjs"
+  },
+  "win": {
+    "target": ["nsis"]
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "appId": "com.study.desk.admin",
+  "productName": "Study Desk Admin",
+  "directories": {
+    "output": "release-admin"
+  },
+  "files": [
+    "dist-admin/**/*",
+    "electron/admin-main.cjs",
+    "package.json"
+  ],
+  "extraMetadata": {
+    "main": "electron/admin-main.cjs"
+  },
+  "win": {
+    "target": ["nsis"]
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true
+  }
+}

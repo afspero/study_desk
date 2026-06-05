@@ -1,0 +1,31 @@
+{
+  "name": "self-learning-platform",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "electron/user-main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "dev:admin": "set APP_TARGET=admin&& vite --host 127.0.0.1",
+    "build": "vite build",
+    "build:user": "vite build",
+    "build:admin": "set APP_TARGET=admin&& vite build",
+    "preview": "vite preview --outDir dist-user",
+    "server": "node server/index.js",
+    "server:dev": "node --watch server/index.js",
+    "electron": "npm run build:user && electron .",
+    "package:win": "npm run build:user && electron-builder --config electron-builder.user.json --win nsis --x64",
+    "package:admin": "npm run build:admin && electron-builder --config electron-builder.admin.json --win nsis --x64"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "electron": "^39.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {}
+}

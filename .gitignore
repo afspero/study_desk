@@ -1,0 +1,9 @@
+node_modules
+.npm-cache
+dist
+dist-admin
+dist-user
+release
+release-user
+.env
+*.log
